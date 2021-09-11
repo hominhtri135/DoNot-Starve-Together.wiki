@@ -91,11 +91,3 @@
 ## 📂Cách tải file Github
    Chuột phải vào Raw -> Lưu trang web thành -> Chọn nơi lưu -> Save 
    ![image](https://user-images.githubusercontent.com/57210639/129554651-c22eb8d1-eee6-4746-9977-8c8b86f19077.png)
-
-
-## 💡Mẹo 
-- Để có thể Rollback được nhiều hơn 5 lần (Phải đánh đổi nhiều dung lượng lưu trữ hơn) ta làm như sau:
-  - Mở file `cluster.ini` trong như mục cluster_* (thư mục world của bạn)
-  - Tại `[MISC]` thêm `max_snapshots = 100`, nó sẽ trông như thế này: 
-  ![image](https://user-images.githubusercontent.com/57210639/128594633-bdc131a5-c1ef-4c0f-86c1-07bc379860a3.png)
-  - Điều này sẽ tạo tối đa 100 bản lưu thay vì 5 bản lưu như mặc định, con số này bạn có thể tuỳ chỉnh theo nhu cầu của bạn!
