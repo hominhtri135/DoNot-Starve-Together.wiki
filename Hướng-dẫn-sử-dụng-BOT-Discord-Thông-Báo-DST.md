@@ -73,7 +73,7 @@
      node bot.js
      ```
 2. Cách 2: Chạy File .bat
-   - Tải file [Run_Bot.bat](Run_Bot.bat) cho vào thư mục `BOT Discord` và mở lên là BOT sẽ chạy
+   - Tải file [Run_Bot.bat](https://github.com/hominhtri135/DoNot-Starve-Together/releases/download/v1/Run_Bot.bat) cho vào thư mục `BOT Discord` và mở lên là BOT sẽ chạy
 ## 5. Cách sử dụng và Lưu Ý
 1. Cách sử dụng:
    - Dùng lệnh `!link` vào 1 kênh trong discord để BOT có thể chat được
