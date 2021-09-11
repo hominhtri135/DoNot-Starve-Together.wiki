@@ -9,7 +9,6 @@
 4. [Chạy BOT](#4-chạy-bot)
 5. [Cách sử dụng và Lưu Ý](#5-cách-sử-dụng-và-lưu-ý)
 6. 📂[Cách tải file Github](#cách-tải-file-github)
-7. 💡[Mẹo](#mẹo)
 
 ## 1. Tạo BOT Discord
 - Truy cập [vào đây](https://discord.com/developers/applications) để tạo BOT
