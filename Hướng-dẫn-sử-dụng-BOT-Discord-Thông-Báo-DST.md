@@ -46,7 +46,7 @@
       let path = "C:/Program Files (x86)/Steam/steamapps/common/Don't Starve Together/data/out.json"; //thay đổi thư mục cài đặt game tại đây
       let path2 = "C:/Program Files (x86)/Steam/steamapps/common/Don't Starve Together/data/in.json"; //thay đổi thư mục cài đặt game tại đây
       ```
-   -  Host bằng [Dedicated](https://dont-starve-game.fandom.com/vi/wiki/Dedicated_server):
+   -  Host bằng [Dedicated](https://github.com/hominhtri135/DoNot-Starve-Together/wiki/H%C6%B0%E1%BB%9Bng-d%E1%BA%ABn-t%E1%BA%A1o-Server-Dedicated-b%E1%BA%B1ng-Script):
       ```
       let path = "C:/Program Files (x86)/Steam/steamapps/common/Don't Starve Together Dedicated Server/data/out.json"; //thay đổi thư mục cài đặt game tại đây
       let path2 = "C:/Program Files (x86)/Steam/steamapps/common/Don't Starve Together Dedicated Server/data/in.json"; //thay đổi thư mục cài đặt game tại đây
