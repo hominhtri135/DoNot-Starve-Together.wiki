@@ -90,7 +90,7 @@ Script có hỗ trợ chạy lại World khi bị xung đột và tắt đột n
 Vì vậy hãy tắt các cửa sổ Lock trước và đến các cửa sổ còn lại
 ## 4. Các chức năng của Script
 ### - Hỗ trợ chạy lại World khi bị Crash  
-### - Hỗ trợ [SteamCMD](https://developer.valvesoftware.com/wiki/SteamCMD#Windows)
+### - Hỗ trợ [SteamCMD](https://developer.valvesoftware.com/wiki/SteamCMD#Windows) (Nếu bạn cài đặt Server bằng Steam thì bạn không cần quan tâm)
 - Sau khi cài đặt SteamCMD
 - Tại bước chọn thư mục `steamapps`, nếu bạn chưa cài đặt `Don't Starve Together Dedicated Server` Script sẽ hỗ trợ bạn cài đặt!
 - Khi chạy Server, sẽ có thêm bước kiểm tra cập nhật `Don't Starve Together Dedicated Server`
