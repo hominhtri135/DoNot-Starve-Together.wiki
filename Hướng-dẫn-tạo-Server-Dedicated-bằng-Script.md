@@ -11,6 +11,7 @@ Nếu Script có lỗi, liên hệ Discord [Minh Trí](https://discordapp.com/us
 3. [Chạy Server Dedicated](#3-chạy-server-dedicated)
 4. [Các chức năng của Script](#4-các-chức-năng-của-script)
 5. 💡 [Q&A](#5--qa)
+6. 💡 [Mẹo](#-mẹo)
 
 ## 1. Cài đặt Don't Starve Together Dedicated Server
 - Vào `Thư Viện` trong Steam
@@ -138,3 +139,10 @@ Vì vậy hãy tắt các cửa sổ Lock trước và đến các cửa sổ c�
    - Khởi chạy 1 World 
    - Mở lại Script
    - Chọn 6 để đổi World và chạy Server thôi!
+
+## 💡 Mẹo 
+- Để có thể Rollback được nhiều hơn 5 lần (Phải đánh đổi nhiều dung lượng lưu trữ hơn) ta làm như sau:
+  - Mở file `cluster.ini` trong như mục cluster_* (thư mục world của bạn)
+  - Tại `[MISC]` thêm `max_snapshots = 100`, nó sẽ trông như thế này: 
+  ![image](https://user-images.githubusercontent.com/57210639/128594633-bdc131a5-c1ef-4c0f-86c1-07bc379860a3.png)
+  - Điều này sẽ tạo tối đa 100 bản lưu thay vì 5 bản lưu như mặc định, con số này bạn có thể tuỳ chỉnh theo nhu cầu của bạn!
