@@ -3,7 +3,7 @@
 # Hướng dẫn tạo Server Dedicated bằng Script
 Với Script này sẽ hỗ trợ bạn cài đặt Mod, chạy Server chỉ bằng vài cú Click chuột, hỗ trợ chạy lại Server khi bị Crash, hỗ trợ SteamCMD, các bước thực hiện bạn đọc hướng dẫn bên dưới nhé!
 
-Nếu Script có lỗi, liên hệ Discord [Minh Trí](https://discordapp.com/users/372270057495199754)!
+Nếu Script có lỗi, liên hệ Discord [Minh Trí](https://discordapp.com/users/372270057495199754)
 
 **Mục Lục:**
 1. [Cài đặt Don't Starve Together Dedicated Server](#1-cài-đặt-dont-starve-together-dedicated-server)
@@ -104,15 +104,16 @@ Vì vậy hãy tắt các cửa sổ Lock trước và đến các cửa sổ c�
 6. Thay đổi World
 7. Thay đổi Token
 8. Cài đặt Script
-   1. Chuyển đổi chế độ 32bit/64bit
-   2. Chuyển đổi chế độ cài đặt Mod
-      - Download (mặc định): đọc các Mod từ World của bạn và ghi vào file `dedicated_server_mods_setup.lua` của `Don't Starve Together Dedicated Server`, khi chạy Server sẽ tự động Download Mod.
-      - Copy: đọc các Mod từ World của bạn và Copy Mod từ `Don't Starve Together` sang `Don't Starve Together Dedicated Server`
-   
-      Sử dụng chế độ Copy khi chế độ Download không hoạt động đúng
-      
-      Chế độ Copy chỉ hỗ trợ khi `Don't Starve Together` và `Don't Starve Together Dedicated Server` cài đặt cùng 1 nơi, tức là cùng thư mục `steamapps`
-   9. Khôi phục lại Script về trạng thái ban đầu 
+
+   1️⃣ Chuyển đổi chế độ 32bit/64bit
+
+   2️⃣ Chuyển đổi chế độ cài đặt Mod
+   - Download (mặc định): đọc các Mod từ World của bạn và ghi vào file `dedicated_server_mods_setup.lua` của `Don't Starve Together Dedicated Server`, khi chạy Server sẽ tự động Download Mod.
+   - Copy: đọc các Mod từ World của bạn và Copy Mod từ `Don't Starve Together` sang `Don't Starve Together Dedicated Server`
+     > - Sử dụng chế độ Copy khi chế độ Download không hoạt động đúng
+     > - Chế độ Copy chỉ hỗ trợ khi `Don't Starve Together` và `Don't Starve Together Dedicated Server` cài đặt cùng 1 nơi, tức là cùng thư mục `steamapps`
+
+   9️⃣ Khôi phục lại Script về trạng thái ban đầu (Dùng khi muốn đổi thư mục `steamapps`)
 ## 5. 💡 Q&A
 1. Làm thế nào để Thêm/Bớt MOD ?
    - Trong Game, tại mục tạo World
