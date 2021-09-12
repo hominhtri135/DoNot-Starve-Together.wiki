@@ -122,6 +122,8 @@ Vì vậy hãy tắt các cửa sổ `Lock` trước và đến các cửa sổ 
      > - Sử dụng chế độ Copy khi chế độ Download không hoạt động đúng
      > - Chế độ Copy chỉ hỗ trợ khi `Don't Starve Together` và `Don't Starve Together Dedicated Server` cài đặt cùng 1 nơi, tức là cùng thư mục `steamapps`
 
+   3️⃣ Thay đổi thư mục `steamapps`
+
    9️⃣ Khôi phục lại Script về trạng thái ban đầu (Dùng khi muốn đổi thư mục `steamapps`)
 ## V. 💡 Q&A
 1. Làm thế nào để Thêm/Bớt MOD ?
