@@ -6,12 +6,12 @@ Với Script này sẽ hỗ trợ bạn tự động cài đặt Mod, chạy Ser
 Nếu Script có lỗi, liên hệ Discord [Minh Trí](https://discordapp.com/users/372270057495199754)
 
 **Mục Lục:**
-1. [Cài đặt Don't Starve Together Dedicated Server](#1-cài-đặt-dont-starve-together-dedicated-server)
-2. [Tải Script và các bước thiết lập](#2-tải-script-và-các-bước-thiết-lập)
-3. [Chạy Server Dedicated](#3-chạy-server-dedicated)
-4. [Các chức năng của Script](#4-các-chức-năng-của-script)
-5. 💡 [Q&A](#5--qa)
-6. 💡 [Mẹo](#-mẹo)
+I. [Cài đặt Don't Starve Together Dedicated Server](#1-cài-đặt-dont-starve-together-dedicated-server)
+II. [Tải Script và các bước thiết lập](#2-tải-script-và-các-bước-thiết-lập)
+III. [Chạy Server Dedicated](#3-chạy-server-dedicated)
+IV. [Các chức năng của Script](#4-các-chức-năng-của-script)
+V. 💡 [Q&A](#5--qa)
+VI. 💡 [Mẹo](#-mẹo)
 
 ## I. Cài đặt Don't Starve Together Dedicated Server
 - Vào `Thư Viện` trong Steam
@@ -144,7 +144,7 @@ Vì vậy hãy tắt các cửa sổ `Lock` trước và đến các cửa sổ 
    - Mở lại Script
    - Chọn 6 để đổi World và chạy Server thôi!
 
-## 💡 Mẹo 
+## VI. 💡 Mẹo 
 - Để có thể Rollback được nhiều hơn 5 lần (Phải đánh đổi nhiều dung lượng lưu trữ hơn) ta làm như sau:
   - Mở file `cluster.ini` trong như mục cluster_* (thư mục world của bạn)
   - Tại `[MISC]` thêm `max_snapshots = 100`, nó sẽ trông như thế này: 
