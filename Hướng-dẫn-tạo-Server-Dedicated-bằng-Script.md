@@ -4,10 +4,8 @@
 Với Script này sẽ hỗ trợ bạn tự động cài đặt Mod, chạy Server chỉ bằng vài cú Click chuột, hỗ trợ chạy lại Server khi bị Crash, hỗ trợ SteamCMD, các bước thực hiện bạn đọc hướng dẫn bên dưới nhé!
 
 Nếu Script có lỗi, liên hệ Discord [Minh Trí](https://discordapp.com/users/372270057495199754)
-
-**Mục Lục:**
-
 ***
+**Mục Lục:**
 
 I. [Cài đặt Don't Starve Together Dedicated Server](#1-cài-đặt-dont-starve-together-dedicated-server)
 
