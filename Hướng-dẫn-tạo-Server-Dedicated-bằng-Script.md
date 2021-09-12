@@ -78,7 +78,7 @@ Chọn `Yes` để dùng phiên bản 64bit hoặc chọn `No` để dùng phiê
    
 ![14](https://user-images.githubusercontent.com/57210639/132955090-d0a4a6c7-e58b-4481-8312-a5e5c7fd4917.png)
 
-### 5. Giao diện chính của Script, hoàn thành các bước thiết lập
+### 5. Giao diện chính của Script, hoàn thành xong các bước thiết lập!
    
 ![image](https://user-images.githubusercontent.com/57210639/132974493-77320f77-9fcf-4450-b9b6-ff37b10ee2a9.png)
 
