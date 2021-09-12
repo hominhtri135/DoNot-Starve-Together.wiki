@@ -1,7 +1,7 @@
 [Hướng dẫn tạo Server Dedicated bằng Script đơn giản và chi tiết](https://github.com/hominhtri135/DoNot-Starve-Together/wiki/H%C6%B0%E1%BB%9Bng-d%E1%BA%ABn-t%E1%BA%A1o-Server-Dedicated-b%E1%BA%B1ng-Script)
 
 # Hướng dẫn sử dụng BOT Discord Thông Báo DST
-⚠Hãy đảm bảo rằng bạn đã Sub [MOD Thông Báo Discord](https://steamcommunity.com/sharedfiles/filedetails/?id=2537774396) và kích hoạt MOD trong Game!
+⚠Hãy đảm bảo rằng bạn đã Sub [MOD Thông Báo Discord](https://steamcommunity.com/sharedfiles/filedetails/?id=2537774396) và kích hoạt MOD trong Game⚠
 
 1. [Tạo BOT Discord](#1-tạo-bot-discord)
 2. [Cài đặt Node.js và BOT](#2-cài-đặt-nodejs-và-bot)
