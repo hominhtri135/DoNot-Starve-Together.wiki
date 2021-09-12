@@ -26,54 +26,55 @@ Nếu Script có lỗi, liên hệ Discord [Minh Trí](https://discordapp.com/us
 
   ![image](https://user-images.githubusercontent.com/57210639/132953344-ef75dd0a-8660-413e-9a8a-13f2a6888a05.png)
 - Đặt Script ngoài màn hình chính (Desktop) đễ tiện sử dụng
-### Mở Script lên và thực hiện thực hiện theo các bước
-1. Chọn thư mục `steamapps` nơi cài đặt `Don't Starve Together Dedicated Server` 
-  
-   ![11](https://user-images.githubusercontent.com/57210639/132953557-f6bdf21f-f1ae-4c61-8801-308d0af5cc5e.png)
-  
-   Nếu bạn không biết mình đã cài đặt `Don't Starve Together Dedicated Server` ở đâu thì làm như sau:
-   - Truy cập vào Thư Viện Steam như ở [Bước 1](#1-cài-đặt-dont-starve-together-dedicated-server)
-   - Chọn vào biểu tượng Bánh Răng → Quản lý → Mở thư mục trên máy
-     ![3](https://user-images.githubusercontent.com/57210639/132953651-56e05dfc-08d0-4336-800e-ce284cb8be98.png)
-   - Tại đây sẽ xác định được đường dẫn thư mục `steamapps`
+- Mở Script lên và thực hiện thực hiện theo các bước
+### 1. Chọn thư mục `steamapps` nơi cài đặt `Don't Starve Together Dedicated Server`
 
-     ![4](https://user-images.githubusercontent.com/57210639/132953655-9e9b1597-f3ff-4e56-973c-b54a0644ebd9.png)
+![11](https://user-images.githubusercontent.com/57210639/132953557-f6bdf21f-f1ae-4c61-8801-308d0af5cc5e.png)
+
+💁🏻‍♂️ Nếu bạn không biết mình đã cài đặt `Don't Starve Together Dedicated Server` ở đâu thì làm như sau:
+- Truy cập vào Thư Viện Steam như ở [Bước 1](#1-cài-đặt-dont-starve-together-dedicated-server)
+- Chọn vào biểu tượng Bánh Răng → Quản lý → Mở thư mục trên máy
+  ![3](https://user-images.githubusercontent.com/57210639/132953651-56e05dfc-08d0-4336-800e-ce284cb8be98.png)
+- Tại đây sẽ xác định được đường dẫn thư mục `steamapps`
+
+  ![4](https://user-images.githubusercontent.com/57210639/132953655-9e9b1597-f3ff-4e56-973c-b54a0644ebd9.png)
    
-2. Chọn thư mục chứa World đã tạo
+### 2. Chọn thư mục chứa World đã tạo
 
-   ![12](https://user-images.githubusercontent.com/57210639/132953788-53b7cc27-09f3-4a79-9fbf-3043e067d155.png)
+![12](https://user-images.githubusercontent.com/57210639/132953788-53b7cc27-09f3-4a79-9fbf-3043e067d155.png)
    
-   Nếu bạn không biết đường dẫn thư mục chứa World của mình ở đâu thì làm như sau:
-   - Trong Game, tại mục tạo World → chọn vào icon 📂
-     ![5](https://user-images.githubusercontent.com/57210639/132954223-5d22be01-8dc7-49ce-a2fe-b329240e1b39.png)
-   - Tại đây sẽ xác định được đường dẫn thư mục chứa World bạn cần
+💁🏻‍♂️ Nếu bạn không biết đường dẫn thư mục chứa World của mình ở đâu thì làm như sau:
+- Trong Game, tại mục tạo World → chọn vào icon 📂
+  ![5](https://user-images.githubusercontent.com/57210639/132954223-5d22be01-8dc7-49ce-a2fe-b329240e1b39.png)
+- Tại đây sẽ xác định được đường dẫn thư mục chứa World bạn cần
 
-     ![6](https://user-images.githubusercontent.com/57210639/132954252-c9b4ff41-61b5-46d4-ae2b-c95ee39749cd.png)
+  ![6](https://user-images.githubusercontent.com/57210639/132954252-c9b4ff41-61b5-46d4-ae2b-c95ee39749cd.png)
     
-3. Nhập `token` Server
+### 3. Nhập `token` Server
    
-   ![13](https://user-images.githubusercontent.com/57210639/132954347-a5abde3d-fc53-4fb8-87be-3cace9c89f2c.png)
+![13](https://user-images.githubusercontent.com/57210639/132954347-a5abde3d-fc53-4fb8-87be-3cace9c89f2c.png)
   
-   Cách lấy mã `token`
-   - Truy cập liên kết: [Klei Account](https://accounts.klei.com/account/game/servers?game=DontStarveTogether)
-   - Đăng nhập bằng tài khoản Steam
-   - Nếu như lần đầu bạn đăng nhập, hãy điền thông tin theo yêu cầu vào form và xác nhận
-   - Phía trên cùng chọn vào `Trò Chơi` → `Máy Chủ Don't Starve Together`
-     ![8](https://user-images.githubusercontent.com/57210639/132954782-a1d6cf1c-eee1-4756-b02d-d78411354dd1.png)
-   - Tại `Tên cụm`, bạn có thể đặt tên tuỳ ý và chọn `Thêm mới máy chủ`
-     ![9](https://user-images.githubusercontent.com/57210639/132954834-d797db32-731e-4878-87ab-9e96f24f3ede.png)
-   - Copy `token` và dán vào Script
-     ![10](https://user-images.githubusercontent.com/57210639/132954856-f9c06116-c65f-483a-9315-190538ca32ae.png)
+💁🏻‍♂️ Cách lấy mã `token`
+- Truy cập liên kết: [Klei Account](https://accounts.klei.com/account/game/servers?game=DontStarveTogether)
+- Đăng nhập bằng tài khoản Steam
+- Nếu như lần đầu bạn đăng nhập, hãy điền thông tin theo yêu cầu vào form và xác nhận
+- Phía trên cùng chọn vào `Trò Chơi` → `Máy Chủ Don't Starve Together`
 
-4. Lựa chọn phiên bản mà bạn muốn Server chạy
+  ![8](https://user-images.githubusercontent.com/57210639/132954782-a1d6cf1c-eee1-4756-b02d-d78411354dd1.png)
+- Tại `Tên cụm`, bạn có thể đặt tên tuỳ ý và chọn `Thêm mới máy chủ`
+  ![9](https://user-images.githubusercontent.com/57210639/132954834-d797db32-731e-4878-87ab-9e96f24f3ede.png)
+- Copy `token` và dán vào Script
+  ![10](https://user-images.githubusercontent.com/57210639/132954856-f9c06116-c65f-483a-9315-190538ca32ae.png)
 
-   Chọn `Yes` để dùng phiên bản 64bit hoặc chọn `No` để dùng phiên bản 32bit
+### 4. Lựa chọn phiên bản mà bạn muốn Server chạy
+
+Chọn `Yes` để dùng phiên bản 64bit hoặc chọn `No` để dùng phiên bản 32bit
    
-   ![14](https://user-images.githubusercontent.com/57210639/132955090-d0a4a6c7-e58b-4481-8312-a5e5c7fd4917.png)
+![14](https://user-images.githubusercontent.com/57210639/132955090-d0a4a6c7-e58b-4481-8312-a5e5c7fd4917.png)
 
-5. Giao diện chính của Script, hoàn thành các bước thiết lập
+### 5. Giao diện chính của Script, hoàn thành các bước thiết lập
    
-   ![15](https://user-images.githubusercontent.com/57210639/132955127-62acf94c-4216-45be-838c-ea238f3176e3.png)
+![15](https://user-images.githubusercontent.com/57210639/132955127-62acf94c-4216-45be-838c-ea238f3176e3.png)
 
 ## 3. Chạy Server Dedicated
 Sau khi hoàn thành xong các bước thiết lập, về sau khi mở Script sẽ hiển thị giao diện chính
