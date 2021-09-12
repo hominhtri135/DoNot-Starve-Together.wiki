@@ -141,7 +141,6 @@ Vì vậy hãy tắt các cửa sổ `Lock` trước và đến các cửa sổ 
    - Tại mục **🌘 Put the computer to sleep** chỉnh tất cả thành **Nerver** → **Save changes** là xong
 4. Làm thế nào để host nhiều World trên 1 máy ?
    - Hãy đảm bảo rằng `server_port` tại các World là khác nhau
-     - Tại thư mục Master và Cave đều có file `server.ini`
      - Mở file `server.ini` trong thư mục Master và Cave của các World
      - Tại phần [NETWORK] 
      - Sửa số cổng tại `server_port = ` sao cho không trùng nhau là được 
