@@ -134,6 +134,7 @@ Vì vậy hãy tắt các cửa sổ `Lock` trước và đến các cửa sổ 
 2. Không thể tìm thấy Server ?
    - Hãy vào Steam và check update Don't Starve Togerther Dedicated Server
 3. Treo máy 1 giời gian, Server tự động tắt ?
+
    Khi máy tính của bạn không hoạt động trong 1 thời gian thì sẽ tự động chuyển vào chế độ ngủ, cách khắc phục như sau:
    - Nhấn tổ hợp phím: Windows + R
    - Nhập `powercfg.cpl` vào hộp thoại Run
