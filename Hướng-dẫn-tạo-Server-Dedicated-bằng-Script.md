@@ -6,6 +6,9 @@ Với Script này sẽ hỗ trợ bạn tự động cài đặt Mod, chạy Ser
 Nếu Script có lỗi, liên hệ Discord [Minh Trí](https://discordapp.com/users/372270057495199754)
 
 **Mục Lục:**
+
+***
+
 I. [Cài đặt Don't Starve Together Dedicated Server](#1-cài-đặt-dont-starve-together-dedicated-server)
 
 II. [Tải Script và các bước thiết lập](#2-tải-script-và-các-bước-thiết-lập)
