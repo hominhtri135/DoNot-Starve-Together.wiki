@@ -7,10 +7,15 @@ Nếu Script có lỗi, liên hệ Discord [Minh Trí](https://discordapp.com/us
 
 **Mục Lục:**
 I. [Cài đặt Don't Starve Together Dedicated Server](#1-cài-đặt-dont-starve-together-dedicated-server)
+
 II. [Tải Script và các bước thiết lập](#2-tải-script-và-các-bước-thiết-lập)
+
 III. [Chạy Server Dedicated](#3-chạy-server-dedicated)
+
 IV. [Các chức năng của Script](#4-các-chức-năng-của-script)
+
 V. 💡 [Q&A](#5--qa)
+
 VI. 💡 [Mẹo](#-mẹo)
 
 ## I. Cài đặt Don't Starve Together Dedicated Server
