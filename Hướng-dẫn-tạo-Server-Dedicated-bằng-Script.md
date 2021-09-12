@@ -13,7 +13,7 @@ Nếu Script có lỗi, liên hệ Discord [Minh Trí](https://discordapp.com/us
 5. 💡 [Q&A](#5--qa)
 6. 💡 [Mẹo](#-mẹo)
 
-## 1. Cài đặt Don't Starve Together Dedicated Server
+## I. Cài đặt Don't Starve Together Dedicated Server
 - Vào `Thư Viện` trong Steam
 - Kích hoạt bộ lọc `Công Cụ`
 
@@ -21,7 +21,7 @@ Nếu Script có lỗi, liên hệ Discord [Minh Trí](https://discordapp.com/us
 - Tìm kiếm `Don't Starve Together Dedicated Server` và Cài Đặt
   ![2  thư viện](https://user-images.githubusercontent.com/57210639/132952972-43e61c51-196f-4671-8de6-84586cf5cca8.png)
 
-## 2. Tải Script và các bước thiết lập
+## II. Tải Script và các bước thiết lập
 - Tải Script hỗ trợ tạo Server Dedicated: [tại đây](https://drive.google.com/u/2/uc?id=1RX-tXiFD0J1NAIkMlqxNVvf9jRtfOZyt&export=download)
 
   ![image](https://user-images.githubusercontent.com/57210639/132953344-ef75dd0a-8660-413e-9a8a-13f2a6888a05.png)
@@ -76,7 +76,7 @@ Chọn `Yes` để dùng phiên bản 64bit hoặc chọn `No` để dùng phiê
    
 ![15](https://user-images.githubusercontent.com/57210639/132955127-62acf94c-4216-45be-838c-ea238f3176e3.png)
 
-## 3. Chạy Server Dedicated
+## III. Chạy Server Dedicated
 Sau khi hoàn thành xong các bước thiết lập, về sau khi mở Script sẽ hiển thị giao diện chính
 
 ![15](https://user-images.githubusercontent.com/57210639/132955127-62acf94c-4216-45be-838c-ea238f3176e3.png)
@@ -91,7 +91,7 @@ Sau khi hoàn thành xong các bước thiết lập, về sau khi mở Script s
 Script có hỗ trợ chạy lại World khi bị xung đột và tắt đột ngột (Crash)
 
 Vì vậy hãy tắt các cửa sổ `Lock` trước và đến các cửa sổ còn lại
-## 4. Các chức năng của Script
+## IV. Các chức năng của Script
 ### - Hỗ trợ chạy lại World khi bị Crash  
 ### - Hỗ trợ [SteamCMD](https://developer.valvesoftware.com/wiki/SteamCMD#Windows) (Nếu cài đặt Server bằng Steam thì bạn không cần quan tâm)
 - Sau khi cài đặt SteamCMD
@@ -117,7 +117,7 @@ Vì vậy hãy tắt các cửa sổ `Lock` trước và đến các cửa sổ 
      > - Chế độ Copy chỉ hỗ trợ khi `Don't Starve Together` và `Don't Starve Together Dedicated Server` cài đặt cùng 1 nơi, tức là cùng thư mục `steamapps`
 
    9️⃣ Khôi phục lại Script về trạng thái ban đầu (Dùng khi muốn đổi thư mục `steamapps`)
-## 5. 💡 Q&A
+## V. 💡 Q&A
 1. Làm thế nào để Thêm/Bớt MOD ?
    - Trong Game, tại mục tạo World
    - Thêm/Bớt MOD tuỳ ý
