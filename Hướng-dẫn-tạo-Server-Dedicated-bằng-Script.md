@@ -145,9 +145,9 @@ Vì vậy hãy tắt các cửa sổ `Lock` trước và đến các cửa sổ 
      - Tại phần [NETWORK] 
      - Sửa số cổng tại `server_port = ` sao cho không trùng nhau là được 
      - Ví dụ: Cluster_1 thì mình sửa ở Master là 10889, Caves là 10890. Cluster_2: Master là 10891, Caves là 10892
-   - Khởi chạy 1 World 
+   - Mở Script chạy 1 World 
    - Mở lại Script
-   - Chọn 6 để đổi World và chạy Server thôi!
+   - Chọn 6 để đổi World và chạy tiếp World còn lại
 
 ## VI. 💡 Mẹo 
 - Để có thể Rollback được nhiều hơn 5 lần (Phải đánh đổi nhiều dung lượng lưu trữ hơn) ta làm như sau:
