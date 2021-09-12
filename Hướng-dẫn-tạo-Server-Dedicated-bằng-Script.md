@@ -80,17 +80,19 @@ Sau khi hoàn thành xong các bước thiết lập, về sau khi mở Script s
 
 ![15](https://user-images.githubusercontent.com/57210639/132955127-62acf94c-4216-45be-838c-ea238f3176e3.png)
 
-### Tại giao diện chính, nhập 1 và Enter để chạy Server
-Sẽ có 4 cửa sổ hiện lên (nếu World có Cave) bao gồm: 2 cửa sổ host chính Master và Cave và kèm theo 2 cửa sổ `Lock` tương ứng
-![16](https://user-images.githubusercontent.com/57210639/132955436-d11feee0-8faf-4ccb-9137-f4fff5572d10.png)
-Đến đây là đã host Server Dedicated thành công, vào game và tìm tên World của mình và chiến thôi!
-![17](https://user-images.githubusercontent.com/57210639/132955440-78a41eaf-17a0-47d4-a918-b0d7f25a7d2c.png)
+### Cách chạy Server
+- Tại giao diện chính, nhập 1 và Enter để chạy Server
+- Sẽ có 4 cửa sổ hiện lên (nếu World có Cave) bao gồm: 2 cửa sổ host chính Master và Cave và kèm theo 2 cửa sổ `Lock` tương ứng
+  ![16](https://user-images.githubusercontent.com/57210639/132955436-d11feee0-8faf-4ccb-9137-f4fff5572d10.png)
+  Đến đây là đã host Server Dedicated thành công, vào game và tìm tên World của mình và chiến thôi!
+  ![17](https://user-images.githubusercontent.com/57210639/132955440-78a41eaf-17a0-47d4-a918-b0d7f25a7d2c.png)
 ### Cách tắt Server
 Script có hỗ trợ chạy lại World khi bị xung đột và tắt đột ngột (Crash)
-Vì vậy hãy tắt các cửa sổ Lock trước và đến các cửa sổ còn lại
+
+Vì vậy hãy tắt các cửa sổ `Lock` trước và đến các cửa sổ còn lại
 ## 4. Các chức năng của Script
 ### - Hỗ trợ chạy lại World khi bị Crash  
-### - Hỗ trợ [SteamCMD](https://developer.valvesoftware.com/wiki/SteamCMD#Windows) (Nếu bạn cài đặt Server bằng Steam thì bạn không cần quan tâm)
+### - Hỗ trợ [SteamCMD](https://developer.valvesoftware.com/wiki/SteamCMD#Windows) (Nếu cài đặt Server bằng Steam thì bạn không cần quan tâm)
 - Sau khi cài đặt SteamCMD
 - Tại bước chọn thư mục `steamapps`, nếu bạn chưa cài đặt `Don't Starve Together Dedicated Server` Script sẽ hỗ trợ bạn cài đặt!
 - Khi chạy Server, sẽ có thêm bước kiểm tra cập nhật `Don't Starve Together Dedicated Server`
