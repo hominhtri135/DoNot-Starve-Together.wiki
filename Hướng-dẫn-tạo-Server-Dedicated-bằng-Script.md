@@ -7,17 +7,17 @@ Nếu Script có lỗi, liên hệ Discord [Minh Trí](https://discordapp.com/us
 ***
 **Mục Lục:**
 
-I. [Cài đặt Don't Starve Together Dedicated Server](#1-cài-đặt-dont-starve-together-dedicated-server)
+I. [Cài đặt Don't Starve Together Dedicated Server](#i-cài-đặt-dont-starve-together-dedicated-server)
 
-II. [Tải Script và các bước thiết lập](#2-tải-script-và-các-bước-thiết-lập)
+II. [Tải Script và các bước thiết lập](#ii-tải-script-và-các-bước-thiết-lập)
 
-III. [Chạy Server Dedicated](#3-chạy-server-dedicated)
+III. [Chạy Server Dedicated](#iii-chạy-server-dedicated)
 
-IV. [Các chức năng của Script](#4-các-chức-năng-của-script)
+IV. [Các chức năng của Script](#iv-các-chức-năng-của-script)
 
-V. 💡 [Q&A](#5--qa)
+V. 💡 [Q&A](#v--qa)
 
-VI. 💡 [Mẹo](#-mẹo)
+VI. 💡 [Mẹo](vi-mẹo)
 
 ## I. Cài đặt Don't Starve Together Dedicated Server
 - Vào `Thư Viện` trong Steam
