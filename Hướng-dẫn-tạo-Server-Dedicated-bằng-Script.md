@@ -124,7 +124,7 @@ Vì vậy hãy tắt các cửa sổ `Lock` trước và đến các cửa sổ 
 
    3️⃣ Thay đổi thư mục `steamapps`
 
-   9️⃣ Khôi phục lại Script về trạng thái ban đầu (Dùng khi muốn đổi thư mục `steamapps`)
+   9️⃣ Khôi phục lại Script về trạng thái ban đầu
 ## V. 💡 Q&A
 1. Làm thế nào để Thêm/Bớt MOD ?
    - Trong Game, tại mục tạo World
