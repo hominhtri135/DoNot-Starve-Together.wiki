@@ -28,7 +28,7 @@ VI. 💡 [Mẹo](#vi--mẹo)
   ![2  thư viện](https://user-images.githubusercontent.com/57210639/132952972-43e61c51-196f-4671-8de6-84586cf5cca8.png)
 
 ## II. Tải Script và các bước thiết lập
-- Tải Script hỗ trợ tạo Server Dedicated: [tại đây](https://drive.google.com/u/2/uc?id=1RX-tXiFD0J1NAIkMlqxNVvf9jRtfOZyt&export=download)
+- Tải Script hỗ trợ tạo Server Dedicated mới nhất: [tại đây](https://drive.google.com/u/2/uc?id=1RX-tXiFD0J1NAIkMlqxNVvf9jRtfOZyt&export=download)
 
   ![image](https://user-images.githubusercontent.com/57210639/132953344-ef75dd0a-8660-413e-9a8a-13f2a6888a05.png)
 - Đặt Script ngoài màn hình chính (Desktop) đễ tiện sử dụng
