@@ -1,7 +1,7 @@
 [Hướng dẫn sử dụng BOT Discord Thông Báo DST](https://github.com/hominhtri135/DoNot-Starve-Together/wiki/H%C6%B0%E1%BB%9Bng-d%E1%BA%ABn-s%E1%BB%AD-d%E1%BB%A5ng-BOT-Discord-Th%C3%B4ng-B%C3%A1o-DST)
 
 # Hướng dẫn tạo Server Dedicated bằng Script | Windows
-Với Script này sẽ hỗ trợ bạn tự động cài đặt Mod không lo bị thiếu Mod, chạy Server chỉ bằng vài cú Click chuột, hỗ trợ chạy lại Server khi bị Crash, hỗ trợ SteamCMD, các bước thực hiện bạn đọc hướng dẫn bên dưới nhé!
+Với Script này sẽ hỗ trợ bạn tự động cài đặt Mod không lo bị thiếu Mod, chạy Server chỉ bằng vài cú Click chuột, hỗ trợ chạy lại Server khi bị Crash, hỗ trợ SteamCMD và các chức năng khác, các bước thực hiện bạn đọc hướng dẫn bên dưới nhé!
 
 Nếu Script có lỗi, liên hệ Discord [Minh Trí](https://discordapp.com/users/372270057495199754)
 ***
