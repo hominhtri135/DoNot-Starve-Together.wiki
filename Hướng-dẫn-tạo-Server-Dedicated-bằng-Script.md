@@ -110,11 +110,11 @@ Vì vậy hãy tắt các cửa sổ `Lock` trước và đến các cửa sổ 
 4. Bật/Tắt chế độ PvP
 5. Quản trị World
 
-   1️⃣ Admin: thêm/xoá Admin, có chức năng quản lý Server và dùng lệnh console
+   1️⃣ Admin: thêm/xoá Admin, có chức năng quản lý Server và dùng lệnh Console
 
    2️⃣ WhiteList: thêm/xoá WhiteList, có chức năng thêm slot ưu tiên cho những người có trong WhiteList
    - Khi bạn mở Server và đến lúc bạn muốn chơi nhưng lại Full Slot, WhiteList sẽ giúp bạn giải quyết vấn đề này
-   - Nếu như bạn mở World với **8 slot** và đặt WhiteList_slots là **2 slot** thì số người chơi tối đa có thể truy cập vào Server lúc này là 6 người và chừa ra **2 slot** để cho những người có trong danh sách WhiteList vào
+   - Nếu như bạn mở World với **8 slot** và đặt WhiteList_slots là **2 slot** thì số người chơi tối đa có thể truy cập vào Server lúc này là 6 người và dành ra **2 slot** cho những người có trong danh sách WhiteList vào Server
 
    3️⃣ Blacklist: thêm/xoá BlackList, có chức năng cấm những người chơi có trong BlackList vào Server
 
