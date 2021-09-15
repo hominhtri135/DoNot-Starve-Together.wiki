@@ -108,7 +108,15 @@ Vì vậy hãy tắt các cửa sổ `Lock` trước và đến các cửa sổ 
 2. Thay đổi mật khẩu
 3. Thay đổi số người chơi
 4. Bật/Tắt chế độ PvP
-5. Thêm/Xoá Admin
+5. Quản trị World
+
+   1️⃣ Admin: thêm/xoá Admin, có chức năng quản lý Server và dùng lệnh console
+
+   2️⃣ WhiteList: thêm/xoá WhiteList, có chức năng thêm slot ưu tiên cho những người có trong WhiteList
+
+   3️⃣ Blacklist: thêm/xoá BlackList, có chức năng cấm những người chơi có trong BlackList vào Server
+
+   4️⃣ Thay đổi số lần Rollback: Mặc định Rollback tối đa được 5 lần, tuỳ chỉnh số lần Rollback mà bạn muốn
 ### - Các Thiết lập về Script
 6. Thay đổi World
 7. Thay đổi Token
