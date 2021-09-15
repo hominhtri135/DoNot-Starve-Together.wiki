@@ -17,8 +17,6 @@ IV. [Các chức năng của Script](#iv-các-chức-năng-của-script)
 
 V. 💡 [Q&A](#v--qa)
 
-VI. 💡 [Mẹo](#vi--mẹo)
-
 ## I. Cài đặt Don't Starve Together Dedicated Server
 - Vào `Thư Viện` trong Steam
 - Kích hoạt bộ lọc `Công Cụ`
@@ -158,13 +156,6 @@ Vì vậy hãy tắt các cửa sổ `Lock` trước và đến các cửa sổ 
      - Tại phần [NETWORK] 
      - Sửa số cổng tại `server_port = ` sao cho không trùng nhau là được 
      - Ví dụ: Cluster_1 thì mình sửa ở Master là 10889, Caves là 10890. Cluster_2: Master là 10891, Caves là 10892
-   - Mở Script chạy 1 World 
+   - Mở Script và chạy trước 1 World 
    - Mở lại Script
    - Chọn 6 để đổi World và chạy tiếp World còn lại
-
-## VI. 💡 Mẹo 
-- Để có thể Rollback được nhiều hơn 5 lần (Phải đánh đổi nhiều dung lượng lưu trữ hơn) ta làm như sau:
-  - Mở file `cluster.ini` trong như mục cluster_* (thư mục world của bạn)
-  - Tại `[MISC]` thêm `max_snapshots = 100`, nó sẽ trông như thế này: 
-  ![image](https://user-images.githubusercontent.com/57210639/128594633-bdc131a5-c1ef-4c0f-86c1-07bc379860a3.png)
-  - Điều này sẽ tạo tối đa 100 bản lưu thay vì 5 bản lưu như mặc định, con số này bạn có thể tuỳ chỉnh theo nhu cầu của bạn!
