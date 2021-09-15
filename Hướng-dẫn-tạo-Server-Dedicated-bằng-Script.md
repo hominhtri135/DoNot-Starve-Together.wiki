@@ -15,6 +15,8 @@ III. [Chạy Server Dedicated](#iii-chạy-server-dedicated)
 
 IV. [Các chức năng của Script](#iv-các-chức-năng-của-script)
 
+V. 💡 [Q&A](#v--qa)
+
 ## I. Cài đặt Don't Starve Together Dedicated Server
 - Vào `Thư Viện` trong Steam
 - Kích hoạt bộ lọc `Công Cụ`
