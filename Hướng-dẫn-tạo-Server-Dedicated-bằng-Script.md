@@ -98,7 +98,7 @@ Vì vậy hãy tắt các cửa sổ `Lock` trước và đến các cửa sổ 
 ## IV. Các chức năng của Script
 ### - Hỗ trợ chạy lại World khi bị Crash  
 ### - Hỗ trợ [SteamCMD](https://developer.valvesoftware.com/wiki/SteamCMD#Windows) (Nếu cài đặt Server bằng Steam thì bạn không cần quan tâm)
-- Sau khi cài đặt SteamCMD
+- Sau khi cài đặt [SteamCMD](https://developer.valvesoftware.com/wiki/SteamCMD#Windows)
 - Tại bước chọn thư mục `steamapps`, nếu bạn chưa cài đặt `Don't Starve Together Dedicated Server` Script sẽ hỗ trợ bạn cài đặt!
 - Khi chạy Server, sẽ có thêm bước kiểm tra cập nhật `Don't Starve Together Dedicated Server`
 ### - Các thiết lập về World
