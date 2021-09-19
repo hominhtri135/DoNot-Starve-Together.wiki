@@ -125,14 +125,15 @@ Vì vậy hãy tắt các cửa sổ `Lock` trước và đến các cửa sổ 
    1️⃣ Chuyển đổi chế độ 32bit/64bit
 
    2️⃣ Chuyển đổi chế độ cài đặt Mod
-   - Download (mặc định): đọc các Mod từ World của bạn và ghi vào file `dedicated_server_mods_setup.lua` của `Don't Starve Together Dedicated Server`, khi chạy Server sẽ tự động Download Mod.
-   - Copy: đọc các Mod từ World của bạn và Copy Mod từ `Don't Starve Together` sang `Don't Starve Together Dedicated Server`
+   - Download (mặc định): đọc Mod từ World của bạn và ghi vào file `dedicated_server_mods_setup.lua` của `Don't Starve Together Dedicated Server`, khi chạy Server sẽ tự động Download Mod.
+   - Copy: đọc Mod từ World của bạn và Copy Mod từ `Don't Starve Together` sang `Don't Starve Together Dedicated Server`
      > - Sử dụng chế độ Copy khi chế độ Download không hoạt động đúng
      > - Chế độ Copy chỉ hỗ trợ khi `Don't Starve Together` và `Don't Starve Together Dedicated Server` cài đặt cùng 1 nơi, tức là cùng thư mục `steamapps`
 
    3️⃣ Thay đổi thư mục `steamapps`
 
    9️⃣ Khôi phục lại Script về trạng thái ban đầu
+9. Tham gia Discord để được hỗ trợ
 ## V. 💡 Q&A
 1. Làm thế nào để Thêm/Bớt MOD ?
    - Trong Game, tại mục tạo World
