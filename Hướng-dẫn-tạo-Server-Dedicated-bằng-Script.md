@@ -78,12 +78,12 @@ Chọn `Yes` để dùng phiên bản 64bit hoặc chọn `No` để dùng phiê
 
 ### 5. Giao diện chính của Script, hoàn thành xong các bước thiết lập!
    
-![image](https://user-images.githubusercontent.com/57210639/132974493-77320f77-9fcf-4450-b9b6-ff37b10ee2a9.png)
+![image](https://user-images.githubusercontent.com/57210639/134899703-7e426557-b1c5-4f99-9895-126c98302d60.png)
 
 ## III. Chạy Server Dedicated
 Sau khi hoàn thành xong các bước thiết lập, về sau khi mở Script sẽ hiển thị giao diện chính
 
-![image](https://user-images.githubusercontent.com/57210639/132974493-77320f77-9fcf-4450-b9b6-ff37b10ee2a9.png)
+![image](https://user-images.githubusercontent.com/57210639/134899703-7e426557-b1c5-4f99-9895-126c98302d60.png)
 
 ### - Cách chạy Server
 - Tại giao diện chính, nhập 1 và Enter để chạy Server
