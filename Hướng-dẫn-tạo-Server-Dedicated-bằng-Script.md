@@ -143,7 +143,7 @@ Vì vậy hãy tắt các cửa sổ `Lock` trước và đến các cửa sổ 
      ![19](https://user-images.githubusercontent.com/57210639/132956787-ea94520b-3193-493e-b97d-6c652b10ee47.png)
    - Như vậy là đã Thêm/Bớt MOD thành công, mở Script và chạy Server thôi!
 2. Không thể tìm thấy Server ?
-   - Hãy vào Steam và check update Don't Starve Togerther Dedicated Server
+   - Hãy vào Steam và kiểm tra cập nhật Don't Starve Togerther Dedicated Server
 3. Treo máy 1 giời gian, Server tự động tắt ?
 
    Khi máy tính của bạn không hoạt động trong 1 thời gian thì sẽ tự động chuyển vào chế độ ngủ, cách khắc phục như sau:
