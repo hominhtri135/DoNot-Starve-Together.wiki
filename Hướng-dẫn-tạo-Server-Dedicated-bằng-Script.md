@@ -175,7 +175,7 @@ Ngoài cài đặt Server bằng [Steam Tool](#i-cài-đặt-dont-starve-togethe
 
 ### Các bước cài đặt:
 1. Tải [SteamCMD](https://steamcdn-a.akamaihd.net/client/installer/steamcmd.zip) ta được file `steamcmd.zip`
-2. Giải nén đến "steamcmd\" (Extract to "steamcmd\") ta được file `steamcmd.exe` (bạn có thể di chuyển thư mục steamcmd này đến ổ đĩa có dung lượng còn trống cao, vì đây là nơi cài đặt `Don't Starve Together Dedicated Server`)
+2. Giải nén đến "steamcmd/\" (Extract to "steamcmd/\") ta được file `steamcmd.exe` (bạn có thể di chuyển thư mục steamcmd này đến ổ đĩa có dung lượng còn trống cao, vì đây là nơi cài đặt `Don't Starve Together Dedicated Server`)
 
    ![image](https://user-images.githubusercontent.com/57210639/135702254-f0a05bc7-0706-4d2c-bb9a-c3851446ddd7.png)
    ![image](https://user-images.githubusercontent.com/57210639/135702127-ba09cedc-b281-4dda-b046-699e1a0fee2b.png)
