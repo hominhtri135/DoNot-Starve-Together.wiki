@@ -167,7 +167,7 @@ Vì vậy hãy tắt các cửa sổ `Lock` trước và đến các cửa sổ 
 ## VI. SteamCMD
 Hướng dẫn cài đặt `Don't Starve Together Dedicated Server` bằng SteamCMD
 
-Ngoài cài đặt Server bằng [Steam Tool](#i-cài-đặt-dont-starve-together-dedicated-server-steam-tool) thì đây là cách thứ 2
+Ngoài cách cài đặt Server bằng [Steam Tool](#i-cài-đặt-dont-starve-together-dedicated-server-steam-tool) thì có thể tải Server bằng SteamCMD
 
 ### Ưu điểm:
 - Không cần đăng nhập vào tài khoản Steam
