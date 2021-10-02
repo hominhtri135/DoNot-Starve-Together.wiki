@@ -181,6 +181,9 @@ Ngoài cài đặt Server bằng [Steam Tool](#i-cài-đặt-dont-starve-togethe
    ![image](https://user-images.githubusercontent.com/57210639/135702127-ba09cedc-b281-4dda-b046-699e1a0fee2b.png)
 
 3. Chạy file `steamcmd.exe` để tải SteamCMD
+
+   ![image](https://user-images.githubusercontent.com/57210639/135703058-c0232e7d-8a2c-46c6-8cac-2ce5922350bb.png)
+
 4. Sau khi tải xong SteamCMD, tắt cửa sổ Console SteamCMD
 
    ![135702099-82a1fa23-6894-446e-b7bc-8486eb503bfa](https://user-images.githubusercontent.com/57210639/135702745-27829f7e-8bd4-4d51-b32d-31bee3038ab9.png)
