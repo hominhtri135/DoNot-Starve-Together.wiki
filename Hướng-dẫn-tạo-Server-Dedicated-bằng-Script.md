@@ -167,13 +167,34 @@ Vì vậy hãy tắt các cửa sổ `Lock` trước và đến các cửa sổ 
 Hướng dẫn cài đặt `Don't Starve Together Dedicated Server` bằng SteamCMD
 (Nếu bạn đã cài đặt Server bằng [Steam Tool](#i-cài-đặt-dont-starve-together-dedicated-server) thì đây là cách thứ 2)
 
-###Ưu điểm:
+### Ưu điểm:
 - Không cần đăng nhập vào tài khoản Steam
 - Mỗi lần chạy sẽ tự động kiểm tra phiên bản mới nhất của `Don't Starve Together Dedicated Server`
 
-###Các bước cài đặt
-1. Tải [SteamCMD](https://developer.valvesoftware.com/wiki/SteamCMD#Windows) 
-2. 
-- Sau khi cài đặt 
-- Tại bước chọn thư mục `steamapps`, nếu bạn chưa cài đặt `Don't Starve Together Dedicated Server` Script sẽ hỗ trợ bạn cài đặt!
-- Khi chạy Server, sẽ có thêm bước kiểm tra cập nhật `Don't Starve Together Dedicated Server`
+### Các bước cài đặt
+1. Tải [SteamCMD](https://steamcdn-a.akamaihd.net/client/installer/steamcmd.zip) ta được file `steamcmd.zip`
+2. Giải nén đến "steamcmd\" (Extract to "steamcmd\") ta được file `steamcmd.exe` (bạn có thể di chuyển thư mục steamcmd này đến ổ đĩa có dung lượng còn trống cao, vì đây là nơi cài đặt `Don't Starve Together Dedicated Server`)
+
+![image](https://user-images.githubusercontent.com/57210639/135702254-f0a05bc7-0706-4d2c-bb9a-c3851446ddd7.png)
+
+![image](https://user-images.githubusercontent.com/57210639/135702127-ba09cedc-b281-4dda-b046-699e1a0fee2b.png)
+
+3. Chạy file `steamcmd.exe` để thực hiện quá trình tải SteamCMD
+4. Sau khi tải xong SteamCMD, tắt cửa sổ Console
+
+![image](https://user-images.githubusercontent.com/57210639/135702099-82a1fa23-6894-446e-b7bc-8486eb503bfa.png)
+
+5. Kiểm tra xem trong SteamCMD có thư mục `steamapps` không, nếu không có hãy tạo thư mục `steamapps`
+
+![image](https://user-images.githubusercontent.com/57210639/135702321-c5b8ef6b-7da6-4958-a25a-094e5bd010fa.png)
+
+6. Mở Script lên và chọn vào thư mục `steamapps` vừa tạo, sẽ có thông báo bạn đang sử dụng SteamCMD và đợi tải `Don't Starve Together Dedicated Server`
+
+![steamapps](https://user-images.githubusercontent.com/57210639/135702570-4f6f868a-05aa-411c-8159-48ec9685b081.png)
+
+![2](https://user-images.githubusercontent.com/57210639/135702575-67c8cf82-c773-4101-8b1d-96549efb88c7.png)
+
+![3](https://user-images.githubusercontent.com/57210639/135702582-8e3ef599-7a11-43e6-b2dd-47c5bdc5a4ee.png)
+
+7. Sau khi tải xong `Don't Starve Together Dedicated Server` màn hình Console SteamCMD sẽ tự tắt, mở lại Script và chọn lại vào thư mục `steamapps`
+8. Các bước còn lại tương tự như phần [II. Tải Script và các bước thiết lập](#ii-tải-script-và-các-bước-thiết-lập)
