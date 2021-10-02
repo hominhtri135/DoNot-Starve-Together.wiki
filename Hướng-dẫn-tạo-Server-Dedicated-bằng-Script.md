@@ -7,7 +7,7 @@ Nếu Script có lỗi, liên hệ Discord [Minh Trí](https://discordapp.com/us
 ***
 **Mục Lục:**
 
-I. [Cài đặt Don't Starve Together Dedicated Server](#i-cài-đặt-dont-starve-together-dedicated-server)
+I. [Cài đặt Don't Starve Together Dedicated Server](#i-cài-đặt-dont-starve-together-dedicated-server-(steam-tool))
 
 II. [Tải Script và các bước thiết lập](#ii-tải-script-và-các-bước-thiết-lập)
 
@@ -19,7 +19,7 @@ V. 💡 [Q&A](#v--qa)
 
 VI. [SteamCMD](#vi-steamcmd)
 
-## I. Cài đặt Don't Starve Together Dedicated Server
+## I. Cài đặt Don't Starve Together Dedicated Server (Steam Tool)
 - Vào `Thư Viện` trong Steam
 - Kích hoạt bộ lọc `Công Cụ`
 
