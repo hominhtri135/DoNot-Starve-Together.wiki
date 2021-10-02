@@ -28,7 +28,7 @@ VI. [SteamCMD](#vi-steamcmd)
   ![2  thư viện](https://user-images.githubusercontent.com/57210639/132952972-43e61c51-196f-4671-8de6-84586cf5cca8.png)
 
 ## II. Tải Script và các bước thiết lập
-- Tải Script hỗ trợ tạo Server Dedicated mới nhất: [TẠI ĐÂY](https://drive.google.com/u/0/uc?id=1ymtvmW4cipfQBNSORK3_1iX6UUY-4sCg&export=download)
+- Tải Script hỗ trợ tạo Server Dedicated mới nhất: **[TẠI ĐÂY](https://drive.google.com/u/0/uc?id=1ymtvmW4cipfQBNSORK3_1iX6UUY-4sCg&export=download)**
 
   ![image](https://user-images.githubusercontent.com/57210639/132953344-ef75dd0a-8660-413e-9a8a-13f2a6888a05.png)
 - Đặt Script ngoài màn hình chính (Desktop) đễ tiện sử dụng
