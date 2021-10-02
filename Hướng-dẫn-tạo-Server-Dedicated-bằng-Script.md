@@ -38,7 +38,7 @@ VI. [SteamCMD](#vi-steamcmd)
 ![11](https://user-images.githubusercontent.com/57210639/132953557-f6bdf21f-f1ae-4c61-8801-308d0af5cc5e.png)
 
 💁🏻‍♂️ Nếu bạn không biết mình đã cài đặt `Don't Starve Together Dedicated Server` ở đâu thì làm như sau:
-- Truy cập vào Thư Viện Steam như ở [Bước 1](#1-cài-đặt-dont-starve-together-dedicated-server)
+- Truy cập vào Thư Viện Steam như ở [Bước 1](#i-cài-đặt-dont-starve-together-dedicated-server-steam-tool)
 - Chọn vào biểu tượng Bánh Răng → Quản lý → Mở thư mục trên máy
   ![3](https://user-images.githubusercontent.com/57210639/132953651-56e05dfc-08d0-4336-800e-ce284cb8be98.png)
 - Tại đây sẽ xác định được đường dẫn thư mục `steamapps`
