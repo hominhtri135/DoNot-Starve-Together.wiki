@@ -163,15 +163,17 @@ Vì vậy hãy tắt các cửa sổ `Lock` trước và đến các cửa sổ 
    - Mở Script và chạy trước 1 World 
    - Mở lại Script
    - Chọn 6 để đổi World và chạy tiếp World còn lại
+
 ## VI. SteamCMD
 Hướng dẫn cài đặt `Don't Starve Together Dedicated Server` bằng SteamCMD
-(Nếu bạn đã cài đặt Server bằng [Steam Tool](#i-cài-đặt-dont-starve-together-dedicated-server) thì đây là cách thứ 2)
+
+Ngoài cài đặt Server bằng [Steam Tool](#i-cài-đặt-dont-starve-together-dedicated-server-steam-tool) thì đây là cách thứ 2
 
 ### Ưu điểm:
 - Không cần đăng nhập vào tài khoản Steam
 - Mỗi lần chạy sẽ tự động kiểm tra phiên bản mới nhất của `Don't Starve Together Dedicated Server`
 
-### Các bước cài đặt
+### Các bước cài đặt:
 1. Tải [SteamCMD](https://steamcdn-a.akamaihd.net/client/installer/steamcmd.zip) ta được file `steamcmd.zip`
 2. Giải nén đến "steamcmd\" (Extract to "steamcmd\") ta được file `steamcmd.exe` (bạn có thể di chuyển thư mục steamcmd này đến ổ đĩa có dung lượng còn trống cao, vì đây là nơi cài đặt `Don't Starve Together Dedicated Server`)
 
@@ -189,11 +191,9 @@ Hướng dẫn cài đặt `Don't Starve Together Dedicated Server` bằng Steam
 
 6. Mở Script lên và chọn vào thư mục `steamapps` vừa tạo, sẽ có thông báo bạn đang sử dụng SteamCMD và đợi tải `Don't Starve Together Dedicated Server`
 
-![steamapps](https://user-images.githubusercontent.com/57210639/135702570-4f6f868a-05aa-411c-8159-48ec9685b081.png)
-
-![2](https://user-images.githubusercontent.com/57210639/135702575-67c8cf82-c773-4101-8b1d-96549efb88c7.png)
-
-![3](https://user-images.githubusercontent.com/57210639/135702582-8e3ef599-7a11-43e6-b2dd-47c5bdc5a4ee.png)
+   ![steamapps](https://user-images.githubusercontent.com/57210639/135702570-4f6f868a-05aa-411c-8159-48ec9685b081.png)
+   ![2](https://user-images.githubusercontent.com/57210639/135702575-67c8cf82-c773-4101-8b1d-96549efb88c7.png)
+   ![3](https://user-images.githubusercontent.com/57210639/135702582-8e3ef599-7a11-43e6-b2dd-47c5bdc5a4ee.png)
 
 7. Sau khi tải xong `Don't Starve Together Dedicated Server` màn hình Console SteamCMD sẽ tự tắt, mở lại Script và chọn lại vào thư mục `steamapps`
 8. Các bước còn lại tương tự như phần [II. Tải Script và các bước thiết lập](#ii-tải-script-và-các-bước-thiết-lập)
