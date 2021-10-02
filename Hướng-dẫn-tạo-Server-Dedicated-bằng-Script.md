@@ -17,6 +17,8 @@ IV. [Các chức năng của Script](#iv-các-chức-năng-của-script)
 
 V. 💡 [Q&A](#v--qa)
 
+VI. [SteamCMD](#vi-steamcmd)
+
 ## I. Cài đặt Don't Starve Together Dedicated Server
 - Vào `Thư Viện` trong Steam
 - Kích hoạt bộ lọc `Công Cụ`
@@ -97,10 +99,7 @@ Script có hỗ trợ chạy lại World khi bị xung đột và tắt đột n
 Vì vậy hãy tắt các cửa sổ `Lock` trước và đến các cửa sổ còn lại
 ## IV. Các chức năng của Script
 ### - Hỗ trợ chạy lại World khi bị Crash  
-### - Hỗ trợ [SteamCMD](https://developer.valvesoftware.com/wiki/SteamCMD#Windows) (Nếu cài đặt Server bằng Steam thì bạn không cần quan tâm)
-- Sau khi cài đặt [SteamCMD](https://developer.valvesoftware.com/wiki/SteamCMD#Windows)
-- Tại bước chọn thư mục `steamapps`, nếu bạn chưa cài đặt `Don't Starve Together Dedicated Server` Script sẽ hỗ trợ bạn cài đặt!
-- Khi chạy Server, sẽ có thêm bước kiểm tra cập nhật `Don't Starve Together Dedicated Server`
+### - Hỗ trợ [SteamCMD](https://developer.valvesoftware.com/wiki/SteamCMD#Windows)
 ### - Các thiết lập về World
 1. Chạy Server
 2. Thay đổi mật khẩu
@@ -125,12 +124,16 @@ Vì vậy hãy tắt các cửa sổ `Lock` trước và đến các cửa sổ 
    1️⃣ Chuyển đổi chế độ 32bit/64bit
 
    2️⃣ Chuyển đổi chế độ cài đặt Mod
-   - Download (mặc định): đọc Mod từ World của bạn và ghi vào file `dedicated_server_mods_setup.lua` của `Don't Starve Together Dedicated Server`, khi chạy Server sẽ tự động Download Mod.
-   - Copy: đọc Mod từ World của bạn và Copy Mod từ `Don't Starve Together` sang `Don't Starve Together Dedicated Server`
+   - Download (mặc định): đọc các Mod đang bật trong World của bạn và ghi vào file `dedicated_server_mods_setup.lua` của `Don't Starve Together Dedicated Server`, khi chạy Server sẽ tự động Download Mod.
+   - Copy: đọc các Mod đang bật trong World của bạn và Copy Mod từ `Don't Starve Together` sang `Don't Starve Together Dedicated Server`
      > - Sử dụng chế độ Copy khi chế độ Download không hoạt động đúng
      > - Chế độ Copy chỉ hỗ trợ khi `Don't Starve Together` và `Don't Starve Together Dedicated Server` cài đặt cùng 1 nơi, tức là cùng thư mục `steamapps`
 
-   3️⃣ Thay đổi thư mục `steamapps`
+   3️⃣ Thay đổi thư mục Copy Mod
+   - Sử dụng khi nơi cài đặt `Don't Starve Together` khác với `Don't Starve Together Dedicated Server`
+   - Trường hợp cụ thể: cài `Don't Starve Together Dedicated Server` bằng SteamCMD nhưng muốn sử dụng chức năng Copy Mod
+
+   4️⃣ Thay đổi thư mục `steamapps`
 
    9️⃣ Khôi phục lại Script về trạng thái ban đầu
 9. Tham gia Discord để được hỗ trợ
@@ -160,3 +163,17 @@ Vì vậy hãy tắt các cửa sổ `Lock` trước và đến các cửa sổ 
    - Mở Script và chạy trước 1 World 
    - Mở lại Script
    - Chọn 6 để đổi World và chạy tiếp World còn lại
+## VI. SteamCMD
+Hướng dẫn cài đặt `Don't Starve Together Dedicated Server` bằng SteamCMD
+(Nếu bạn đã cài đặt Server bằng [Steam Tool](#i-cài-đặt-dont-starve-together-dedicated-server) thì đây là cách thứ 2)
+
+###Ưu điểm:
+- Không cần đăng nhập vào tài khoản Steam
+- Mỗi lần chạy sẽ tự động kiểm tra phiên bản mới nhất của `Don't Starve Together Dedicated Server`
+
+###Các bước cài đặt
+1. Tải [SteamCMD](https://developer.valvesoftware.com/wiki/SteamCMD#Windows) 
+2. 
+- Sau khi cài đặt 
+- Tại bước chọn thư mục `steamapps`, nếu bạn chưa cài đặt `Don't Starve Together Dedicated Server` Script sẽ hỗ trợ bạn cài đặt!
+- Khi chạy Server, sẽ có thêm bước kiểm tra cập nhật `Don't Starve Together Dedicated Server`
