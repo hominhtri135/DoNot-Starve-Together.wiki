@@ -99,7 +99,7 @@ Script có hỗ trợ chạy lại World khi bị xung đột và tắt đột n
 Vì vậy hãy tắt các cửa sổ `Lock` trước và đến các cửa sổ còn lại
 ## IV. Các chức năng của Script
 ### - Hỗ trợ chạy lại World khi bị Crash  
-### - Hỗ trợ [SteamCMD](https://developer.valvesoftware.com/wiki/SteamCMD#Windows)
+### - Hỗ trợ [SteamCMD](#vi-steamcmd)
 ### - Các thiết lập về World
 1. Chạy Server
 2. Thay đổi mật khẩu
