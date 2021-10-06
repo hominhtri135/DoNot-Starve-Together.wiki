@@ -10,6 +10,8 @@ Từ bản update nhân vật Wanda cho đến nay, chức năng Download mod b�
 - Các lưu ý khi sử dụng cách này:
   1. Hãy đảm bảo rằng đã đăng ký hết Mod có trong World đang chạy, nếu không sẽ bị thiếu Mod
   2. Khi Mod có update mới, cần phải vào game để update Mod, sau khi update Mod xong cần tắt Server và chạy lại Script
+
+- Ai biết cách fix lỗi Download thiếu Mod bằng cách ghi vào file `dedicated_server_mods_setup.lua` thì chia sẽ với mình nha, Discord [Minh Trí](https://discordapp.com/users/372270057495199754)
 ***
 
 # Hướng dẫn tạo Server Dedicated bằng Script | Windows
