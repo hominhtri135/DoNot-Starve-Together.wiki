@@ -2,7 +2,7 @@
 
 ***
 # **🚨Chú ý🚨**
-Từ bản update nhân vật Wanda, chức năng Download mod bằng cách ghi vào file `dedicated_server_mods_setup.lua` hoạt động không ổn định, thường xuyên bị thiếu Mod, nếu ai đang bị lỗi trên thì làm như sau:
+Từ bản update nhân vật Wanda cho đến nay, chức năng Download mod bằng cách ghi vào file `dedicated_server_mods_setup.lua` hoạt động không ổn định, thường xuyên bị thiếu Mod, nếu ai đang bị lỗi trên thì làm như sau:
 - Cách khắc phục hiện tại là sử dụng chức năng Copy mod (chọn 8 -> 2 trong script)
   > Chức năng này sẽ copy Mod từ game `Don't Starve Together` sang `Dedi Server`
 
