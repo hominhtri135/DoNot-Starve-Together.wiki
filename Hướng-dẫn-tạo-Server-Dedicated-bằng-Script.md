@@ -127,13 +127,15 @@ Vì vậy hãy tắt các cửa sổ `Lock` trước và đến các cửa sổ 
    1️⃣ Chuyển đổi chế độ 32bit/64bit
 
    2️⃣ Chuyển đổi chế độ cài đặt Mod
-   - Download (mặc định): đọc các Mod đang bật trong World của bạn và ghi vào file `dedicated_server_mods_setup.lua` của `Don't Starve Together Dedicated Server`, khi chạy Server sẽ tự động Download Mod.
+   - ![outline_file_download_black_24dp](https://user-images.githubusercontent.com/57210639/136409143-5790dc47-6efd-438b-801c-485d6041c9b0.png) Download (mặc định): đọc các Mod đang bật trong World của bạn và ghi vào file `dedicated_server_mods_setup.lua` của `Don't Starve Together Dedicated Server`, khi chạy Server sẽ tự động Download Mod.
    - Copy: đọc các Mod đang bật trong World của bạn và Copy Mod từ `Don't Starve Together` sang `Don't Starve Together Dedicated Server`
-     > - Sử dụng chế độ Copy khi chế độ Download không hoạt động đúng
+     > - 
      > - Nếu ai sử dụng SteamCMD thì cần đổi đường dẫn cài Mod sang nơi cài đặt của game `Don't Starve Together` bằng cách chọn 8 -> 3 trong Script trước sau đó chọn 8 -> 3 để đổi chế độ Mod sang Copy
-   - Các lưu ý khi sử dụng chế độ Copy Mod:
-     1. Hãy đảm bảo rằng đã đăng ký hết Mod có trong World đang chạy, nếu không sẽ bị thiếu Mod
-     2. Khi Mod có update mới, cần phải vào game để update Mod, sau khi update Mod xong cần tắt Server và chạy lại Script
+   - 🚨 Các lưu ý khi sử dụng chế độ Copy Mod:
+     1. Sử dụng chế độ Copy khi chế độ Download không hoạt động đúng
+     2. Nếu sử dụng SteamCMD thì cần đổi đường dẫn Mod sang nơi cài đặt của game `Don't Starve Together` bằng cách chọn 8 -> 3 trong Script trước sau đó chọn 8 -> 3 để đổi chế độ Mod sang Copy
+     3. Hãy đảm bảo rằng đã đăng ký hết Mod có trong World đang chạy, nếu không sẽ bị thiếu Mod
+     4. Khi Mod có update mới, cần phải vào game để update Mod, sau khi update Mod xong cần tắt Server và chạy lại Script
 
    3️⃣ Thay đổi thư mục Copy Mod
    - Sử dụng khi nơi cài đặt `Don't Starve Together` khác với `Don't Starve Together Dedicated Server`
