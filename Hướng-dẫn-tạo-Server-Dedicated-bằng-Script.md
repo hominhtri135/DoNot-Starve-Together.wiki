@@ -1,18 +1,6 @@
 [Hướng dẫn sử dụng BOT Discord Thông Báo DST](https://github.com/hominhtri135/DoNot-Starve-Together/wiki/H%C6%B0%E1%BB%9Bng-d%E1%BA%ABn-s%E1%BB%AD-d%E1%BB%A5ng-BOT-Discord-Th%C3%B4ng-B%C3%A1o-DST)
 
 ***
-# **🚨Chú ý🚨**
-Từ bản update nhân vật Wanda cho đến nay, chức năng Download mod bằng cách ghi vào file `dedicated_server_mods_setup.lua` hoạt động không ổn định, thường xuyên bị thiếu Mod. Lỗi có thể đến từ bản cập nhật hoặc liên quan đến đường truyền mạng với tình trạng đứt cáp hiện nay, nếu ai đang bị lỗi trên thì làm như sau:
-- Cách khắc phục hiện tại là sử dụng chức năng Copy mod (chọn 8 -> 2 trong script)
-  > Chức năng này sẽ copy Mod từ game `Don't Starve Together` sang `Dedi Server`
-
-  > (Nếu ai sử dụng SteamCMD thì cần đổi đường dẫn cài Mod sang nơi cài đặt của game `Don't Starve Together` bằng cách chọn 8 -> 3 trong Script trước sau đó chọn 8 -> 3 để đổi chế độ Mod sang Copy)
-- Các lưu ý khi sử dụng cách này:
-  1. Hãy đảm bảo rằng đã đăng ký hết Mod có trong World đang chạy, nếu không sẽ bị thiếu Mod
-  2. Khi Mod có update mới, cần phải vào game để update Mod, sau khi update Mod xong cần tắt Server và chạy lại Script
-
-- Ai biết cách fix lỗi Download thiếu Mod bằng cách ghi vào file `dedicated_server_mods_setup.lua` thì chia sẽ với mình nha, Discord [Minh Trí](https://discordapp.com/users/372270057495199754)
-***
 
 # Hướng dẫn tạo Server Dedicated bằng Script | Windows
 
