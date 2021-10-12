@@ -18,7 +18,7 @@ III. [Chạy Server Dedicated](#iii-chạy-server-dedicated)
 
 IV. [Các chức năng của Script](#iv-các-chức-năng-của-script)
 
-V. 💡 [Q&A](#v--qa)
+V. 💡 [FAQ](#v--faq
 
 VI. [SteamCMD](#vi-steamcmd)
 
@@ -143,7 +143,7 @@ Vì vậy hãy tắt các cửa sổ `Lock` trước và đến các cửa sổ 
 
    9️⃣ Khôi phục lại Script về trạng thái ban đầu
 9. Tham gia Discord để được hỗ trợ
-## V. 💡 Q&A
+## V. 💡 FAQ
 1. Làm thế nào để Thêm/Bớt MOD ?
    - Trong Game, tại mục tạo World
    - Thêm/Bớt MOD tuỳ ý
