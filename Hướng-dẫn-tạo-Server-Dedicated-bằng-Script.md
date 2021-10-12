@@ -18,7 +18,7 @@ III. [Chạy Server Dedicated](#iii-chạy-server-dedicated)
 
 IV. [Các chức năng của Script](#iv-các-chức-năng-của-script)
 
-V. 💡 [FAQ](#v--faq
+V. 💡 [FAQ](#v--faq)
 
 VI. [SteamCMD](#vi-steamcmd)
 
