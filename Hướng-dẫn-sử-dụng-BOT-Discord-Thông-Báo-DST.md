@@ -28,13 +28,13 @@
 - Trên thanh địa chỉ của thư mục `BOT Discord`, gõ `cmd` và **Enter** hộp thoại cmd sẽ xuất hiện![image](https://user-images.githubusercontent.com/57210639/128591687-66ba0f58-0ee5-4fdc-af0c-2e6d47035102.png)![image](https://user-images.githubusercontent.com/57210639/128591731-5629d2f2-8eaf-4a38-ac23-58349e934ce0.png)
 - Nhập và chạy lần lượt các lệnh sau: 
   ```
-  npm install node.js
+  npm i discord.js@12.5.3
   ```
   ```
-  npm install discord.js@12.5.3
+  npm i axios
   ```
   ```
-  npm install moment
+  npm i moment
   ```
 - Tải file [bot.js](https://github.com/hominhtri135/DoNot-Starve-Together/releases/download/v1/bot.js) và cho vào thư mục `BOT Discord`
 - Sau khi cài đặt xong và copy file [bot.js](https://github.com/hominhtri135/DoNot-Starve-Together/releases/download/v1/bot.js) sẽ được các mục sau: ![image](https://user-images.githubusercontent.com/57210639/128592187-aa41c923-115c-41d9-81e2-5ad5a1ff3b91.png)
