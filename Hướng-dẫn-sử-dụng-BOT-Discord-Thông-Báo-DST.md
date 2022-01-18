@@ -39,32 +39,28 @@
   ```
   npm i moment
   ```
-- Tải file [bot.js](https://github.com/hominhtri135/DoNot-Starve-Together/releases/download/v1/bot.js) và cho vào thư mục `BOT Discord`
-- Sau khi cài đặt xong và copy file [bot.js](https://github.com/hominhtri135/DoNot-Starve-Together/releases/download/v1/bot.js) sẽ được các mục sau: ![image](https://user-images.githubusercontent.com/57210639/128592187-aa41c923-115c-41d9-81e2-5ad5a1ff3b91.png)
-## 3. Chỉnh sửa file `bot.js` bằng [NotePad++](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.1.3/npp.8.1.3.Installer.exe)
-1. Thay đổi đường dẫn của thư mục game trên máy của bạn, mặc định là:
-   -  Host bằng game: 
-      ```
-      let pathGame = "C:/Program Files (x86)/Steam/steamapps/common/Don't Starve Together" //thay đổi thư mục cài đặt game tại đây
-      ```
-   -  Host bằng [Dedicated](https://github.com/hominhtri135/DoNot-Starve-Together/wiki/H%C6%B0%E1%BB%9Bng-d%E1%BA%ABn-t%E1%BA%A1o-Server-Dedicated-b%E1%BA%B1ng-Script):
-      ```
-      let pathGame = "C:/Program Files (x86)/Steam/steamapps/common/Don't Starve Together Dedicated Server" //thay đổi thư mục cài đặt game tại đây
-      ```
-   ![image](https://user-images.githubusercontent.com/57210639/149359093-2c76d520-7387-490a-9bec-a97947243578.png)
-2. Thay đổi `Your-User-ID` bằng ID Discord của bạn ([cách lấy User ID Discord](https://techswift.org/2020/04/22/how-to-find-your-user-id-on-discord/)) ![image](https://user-images.githubusercontent.com/57210639/128592990-99f3f572-6068-43c2-9fea-556743656aff.png)
-   - Để thêm nhiều Admin hơn, ví dụ có 3 Admin ta sửa như sau:
-     - Sửa 
-     ```
-     message.author.id == "Your-User-ID"
-     ```
-     - Thành
-     ```
-     message.author.id == "UserID_1" || message.author.id == "UserID_2" || message.author.id == "UserID_3"
-     ```
-   ![image](https://user-images.githubusercontent.com/57210639/128594212-59c9d974-6188-48bc-bfe3-c7cb2f8261f5.png)
-
-4. Thay đổi `Your-Token` bằng token BOT đã lấy ở [Bước 1](#1-tạo-bot-discord) ![image](https://user-images.githubusercontent.com/57210639/128593146-57536273-4056-421b-bf0b-be6031a96a1b.png)
+- Tải file [bot_discord_dst.rar](https://github.com/hominhtri135/DoNot-Starve-Together/releases/download/v2/bot_discord_dst.rar) và giải nén vào thư mục `BOT Discord`
+- Sau khi cài đặt xong và giả nén file [bot_discord_dst.rar](https://github.com/hominhtri135/DoNot-Starve-Together/releases/download/v2/bot_discord_dst.rar) sẽ được các mục sau: ![image](https://user-images.githubusercontent.com/57210639/149911348-eb6a3594-5713-4d79-88b8-398197bc1ca7.png)
+## 3. Chỉnh sửa file `.\src\settings.js` bằng [NotePad++](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.1.3/npp.8.1.3.Installer.exe)
+![image](https://user-images.githubusercontent.com/57210639/149912798-9d962a90-44bd-4cfa-b779-5988a2265318.png)
+1. Thay đổi đường dẫn của thư mục game trên máy của bạn, tạo Server trực tiếp bằng game hoặc Dedicated thì thay đổi đường dẫn tương ứng:
+   Lưu ý: Dấu ngăn cách thư phục phải là dấu `/`
+   ```
+   "pathGame": "C:/Program Files (x86)/Steam/steamapps/common/Don't Starve Together Dedicated Server",
+   ```
+2. Thay đổi `id_discord` bằng ID Discord của bạn ([cách lấy User ID Discord](https://techswift.org/2020/04/22/how-to-find-your-user-id-on-discord/)) ![image](https://user-images.githubusercontent.com/57210639/128592990-99f3f572-6068-43c2-9fea-556743656aff.png)
+   ```
+   "admin": [
+       "id_discord_1", //chú thích 1
+       "id_discord_2", //chú thích 2
+       "id_discord_3", //chú thích 3
+       //...
+   ],
+   ```
+4. Thay đổi token BOT đã lấy ở [Bước 1](#1-tạo-bot-discord) ![image](https://user-images.githubusercontent.com/57210639/128593146-57536273-4056-421b-bf0b-be6031a96a1b.png)
+   ```
+   "token": "thay token bot tại đây",//main
+   ```
 ## 4. Chạy BOT
 1. Cách 1: Chạy bằng CMD
    - Nhập `cmd` vào thanh địa chỉ của thư mục `BOT Discord`
