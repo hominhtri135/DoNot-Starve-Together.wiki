@@ -49,7 +49,7 @@
    ```
    "pathGame": "C:/Program Files (x86)/Steam/steamapps/common/Don't Starve Together Dedicated Server",
    ```
-2. Thay đổi `id_discord` bằng ID Discord của bạn ([cách lấy User ID Discord](https://techswift.org/2020/04/22/how-to-find-your-user-id-on-discord/)) ![image](https://user-images.githubusercontent.com/57210639/128592990-99f3f572-6068-43c2-9fea-556743656aff.png)
+2. Thay đổi `id_discord` bằng ID Discord của bạn ([cách lấy User ID Discord](https://techswift.org/2020/04/22/how-to-find-your-user-id-on-discord/))
    ```
    "admin": [
        "id_discord_1", //chú thích 1
