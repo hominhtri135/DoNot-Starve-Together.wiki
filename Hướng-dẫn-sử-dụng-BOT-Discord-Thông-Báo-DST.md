@@ -28,6 +28,9 @@
 - Trên thanh địa chỉ của thư mục `BOT Discord`, gõ `cmd` và **Enter** hộp thoại cmd sẽ xuất hiện![image](https://user-images.githubusercontent.com/57210639/128591687-66ba0f58-0ee5-4fdc-af0c-2e6d47035102.png)![image](https://user-images.githubusercontent.com/57210639/128591731-5629d2f2-8eaf-4a38-ac23-58349e934ce0.png)
 - Nhập và chạy lần lượt các lệnh sau: 
   ```
+  npm i node.js
+  ```
+  ```
   npm i discord.js@12.5.3
   ```
   ```
