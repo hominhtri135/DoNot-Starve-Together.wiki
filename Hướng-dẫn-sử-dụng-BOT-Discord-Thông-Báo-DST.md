@@ -58,7 +58,7 @@
        //...
    ],
    ```
-4. Thay đổi token BOT đã lấy ở [Bước 1](#1-tạo-bot-discord) ![image](https://user-images.githubusercontent.com/57210639/128593146-57536273-4056-421b-bf0b-be6031a96a1b.png)
+4. Thay đổi token BOT đã lấy ở [Bước 1](#1-tạo-bot-discord)
    ```
    "token": "thay token bot tại đây",//main
    ```
