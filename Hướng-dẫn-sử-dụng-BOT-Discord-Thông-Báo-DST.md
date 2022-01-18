@@ -83,7 +83,7 @@
    - Nếu BOT đang hoạt động và đã dùng lệnh `!link` mà BOT không chat gì. Vui lòng kiểm tra lại đường dẫn của game đã đúng chưa!
 3. Các lệnh BOT hỗ trợ khi dùng lệnh `!help`
 
-![command](https://user-images.githubusercontent.com/57210639/128593662-644b1680-b5e8-4020-9d51-ddc509a7bc62.png)
+![4](https://user-images.githubusercontent.com/57210639/149914755-00be3919-d9a3-4c25-ba5b-239bf750572c.png)
 
 ## 📂Cách tải file Github
    Chuột phải vào Raw -> Lưu trang web thành -> Chọn nơi lưu -> Save 
