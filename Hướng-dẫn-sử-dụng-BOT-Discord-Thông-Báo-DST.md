@@ -5,7 +5,7 @@
 
 1. [Tạo BOT Discord](#1-tạo-bot-discord)
 2. [Cài đặt Node.js và BOT](#2-cài-đặt-nodejs-và-bot)
-3. [Chỉnh sửa file `bot.js`](#3-chỉnh-sửa-file-srcsettingsjs-bằng-notepad)
+3. [Chỉnh sửa file `.\src\settings.js`](#3-chỉnh-sửa-file-srcsettingsjs-bằng-notepad)
 4. [Chạy BOT](#4-chạy-bot)
 5. [Cách sử dụng và Lưu Ý](#5-cách-sử-dụng-và-lưu-ý)
 6. 📂[Cách tải file Github](#cách-tải-file-github)
