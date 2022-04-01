@@ -49,18 +49,18 @@
    ```
    "pathGame": "C:/Program Files (x86)/Steam/steamapps/common/Don't Starve Together Dedicated Server",
    ```
-2. Thay đổi `id_discord` bằng ID Discord của bạn ([cách lấy User ID Discord](https://techswift.org/2020/04/22/how-to-find-your-user-id-on-discord/))
+2. Thay đổi `id_user_discord` bằng ID Discord của bạn ([cách lấy User ID Discord](https://techswift.org/2020/04/22/how-to-find-your-user-id-on-discord/))
    ```
    "admin": [
-       "id_discord_1", //chú thích 1
-       "id_discord_2", //chú thích 2
-       "id_discord_3", //chú thích 3
-       //...
+            "id_user_discord_1", //admin 1
+            "id_user_discord_2", //admin 2
+            "id_user_discord_3", //admin 3
+            //...
    ],
    ```
 4. Thay đổi token BOT đã lấy ở [Bước 1](#1-tạo-bot-discord)
    ```
-   "token": "thay token bot tại đây",//main
+   "token": "thay TOKEN BOT DISCORD tại đây",
    ```
 ## 4. Chạy BOT
 1. Cách 1: Chạy bằng CMD
