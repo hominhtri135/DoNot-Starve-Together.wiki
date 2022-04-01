@@ -39,8 +39,8 @@
   ```
   npm i moment
   ```
-- Tải file [bot_discord_dst.rar](https://github.com/hominhtri135/DoNot-Starve-Together/releases/download/v2/bot_discord_dst.rar) và giải nén vào thư mục `BOT Discord`
-- Sau khi cài đặt xong và giả nén file [bot_discord_dst.rar](https://github.com/hominhtri135/DoNot-Starve-Together/releases/download/v2/bot_discord_dst.rar) sẽ được các mục sau: ![image](https://user-images.githubusercontent.com/57210639/149911348-eb6a3594-5713-4d79-88b8-398197bc1ca7.png)
+- Tải file [bot_discord_dst_v3.rar](https://github.com/hominhtri135/DoNot-Starve-Together/releases/download/v3/bot_discord_dst_v3.zip) và giải nén vào thư mục `BOT Discord`
+- Sau khi cài đặt xong và giả nén file [bot_discord_dst_v3.rar](https://github.com/hominhtri135/DoNot-Starve-Together/releases/download/v3/bot_discord_dst_v3.zip) sẽ được các mục sau: ![image](https://user-images.githubusercontent.com/57210639/149911348-eb6a3594-5713-4d79-88b8-398197bc1ca7.png)
 ## 3. Chỉnh sửa file `.\src\settings.js` bằng [NotePad++](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.1.3/npp.8.1.3.Installer.exe)
 ![image](https://user-images.githubusercontent.com/57210639/149912798-9d962a90-44bd-4cfa-b779-5988a2265318.png)
 1. Thay đổi đường dẫn của thư mục game trên máy của bạn, tạo Server trực tiếp bằng game hoặc Dedicated thì thay đổi đường dẫn tương ứng:
