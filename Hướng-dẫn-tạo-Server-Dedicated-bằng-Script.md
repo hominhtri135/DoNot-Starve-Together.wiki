@@ -6,7 +6,7 @@
 
 Với Script này sẽ hỗ trợ bạn tự động cài đặt không lo bị thiếu Mod, chạy Server chỉ bằng vài cú Click chuột, hỗ trợ chạy lại Server khi bị Crash, hỗ trợ SteamCMD và các chức năng khác, các bước thực hiện bạn đọc hướng dẫn bên dưới nhé!
 
-Nếu Script có lỗi, liên hệ Discord [Minh Trí](https://discordapp.com/users/372270057495199754)
+Nếu Script có lỗi, liên hệ Discord [Minh Trí](https://dsc.gg/minhtri)
 ***
 **Mục Lục:**
 
