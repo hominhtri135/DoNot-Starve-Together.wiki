@@ -4,6 +4,7 @@
 
 # Hướng dẫn sử dụng BOT Discord Thông Báo DST
 ⚠Hãy đảm bảo rằng bạn đã Sub [MOD Thông Báo Discord](https://steamcommunity.com/sharedfiles/filedetails/?id=2537774396) và kích hoạt MOD trong Game⚠
+[Link tải bot_discord_dst_v3.2.zip](https://github.com/hominhtri135/DoNot-Starve-Together/releases/download/v3.2/bot_discord_dst_v3.2.zip)
 
 1. [Tạo BOT Discord](#1-tạo-bot-discord)
 2. [Cài đặt Node.js và BOT](#2-cài-đặt-nodejs-và-bot)
@@ -41,8 +42,8 @@
   ```
   npm i moment
   ```
-- Tải file [bot_discord_dst_v3.1.zip](https://github.com/hominhtri135/DoNot-Starve-Together/releases/download/v3.1/bot_discord_dst_v3.1.zip) và giải nén vào thư mục `BOT Discord`
-- Sau khi cài đặt xong và giả nén file [bot_discord_dst_v3.1.zip](https://github.com/hominhtri135/DoNot-Starve-Together/releases/download/v3.1/bot_discord_dst_v3.1.zip) sẽ được các mục sau: ![image](https://user-images.githubusercontent.com/57210639/149911348-eb6a3594-5713-4d79-88b8-398197bc1ca7.png)
+- Tải file `bot_discord_dst.zip` ở đầu trang và giải nén vào thư mục `BOT Discord`
+- Sau khi cài đặt xong và giả nén file `bot_discord_dst.zip` sẽ được các mục sau: ![image](https://user-images.githubusercontent.com/57210639/149911348-eb6a3594-5713-4d79-88b8-398197bc1ca7.png)
 ## 3. Chỉnh sửa file `.\src\settings.js` bằng [NotePad++](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.1.3/npp.8.1.3.Installer.exe)
 ![image](https://user-images.githubusercontent.com/57210639/149912798-9d962a90-44bd-4cfa-b779-5988a2265318.png)
 1. Thay đổi đường dẫn của thư mục game trên máy của bạn, tạo Server trực tiếp bằng game hoặc Dedicated thì thay đổi đường dẫn tương ứng:
