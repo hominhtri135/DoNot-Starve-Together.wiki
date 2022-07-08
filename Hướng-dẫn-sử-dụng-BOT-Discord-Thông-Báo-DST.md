@@ -5,7 +5,7 @@
 # Hướng dẫn sử dụng BOT Discord Thông Báo DST
 ⚠Hãy đảm bảo rằng bạn đã Sub [MOD Thông Báo Discord](https://steamcommunity.com/sharedfiles/filedetails/?id=2537774396) và kích hoạt MOD trong Game⚠
 
-[Link tải bot_discord_dst_v3.2.zip](https://github.com/hominhtri135/DoNot-Starve-Together/releases/download/v3.2/bot_discord_dst_v3.2.zip)
+Link tải file [bot_discord_dst_v3.2.zip](https://github.com/hominhtri135/DoNot-Starve-Together/releases/download/v3.2/bot_discord_dst_v3.2.zip)
 
 1. [Tạo BOT Discord](#1-tạo-bot-discord)
 2. [Cài đặt Node.js và BOT](#2-cài-đặt-nodejs-và-bot)
