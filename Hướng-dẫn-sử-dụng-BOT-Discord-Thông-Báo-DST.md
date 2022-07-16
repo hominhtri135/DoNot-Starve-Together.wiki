@@ -67,14 +67,11 @@ Link tải file [bot_discord_dst_v3.4.zip](https://github.com/hominhtri135/DoNot
    "token": "thay TOKEN BOT DISCORD tại đây",
    ```
 ## 4. Chạy BOT
-1. Cách 1: Chạy bằng CMD
    - Nhập `cmd` vào thanh địa chỉ của thư mục `BOT Discord`
    - Chạy lệnh sau để run BOT
      ```
      node bot.js
      ```
-2. Cách 2: Chạy File .bat
-   - Tải file [Run_Bot.bat](https://github.com/hominhtri135/DoNot-Starve-Together/releases/download/v1/Run_Bot.bat) cho vào thư mục `BOT Discord` và mở lên là BOT sẽ chạy
 ## 5. Cách sử dụng và Lưu Ý
 1. Cách sử dụng:
    - Dùng lệnh `!link` vào kênh chat trong Discord để liên kết BOT
