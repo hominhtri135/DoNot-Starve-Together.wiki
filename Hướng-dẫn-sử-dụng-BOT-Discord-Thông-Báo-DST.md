@@ -11,7 +11,7 @@ Link tải file [bot_discord_dst_v3.4.zip](https://github.com/hominhtri135/DoNot
 2. [Cài đặt Node.js và BOT](#2-cài-đặt-nodejs-và-bot)
 3. [Chỉnh sửa file `.\src\settings.js`](#3-chỉnh-sửa-file-srcsettingsjs-bằng-notepad)
 4. [Chạy BOT](#4-chạy-bot)
-5. [Cách sử dụng và Lưu Ý](#5-cách-sử-dụng-và-lưu-ý)
+5. [Cách sử dụng và Lưu Ý](#5-cách-sử-dụng-và-lưu-Ý)
 6. 📂[Cách tải file Github](#cách-tải-file-github)
 
 ## 1. Tạo BOT Discord
