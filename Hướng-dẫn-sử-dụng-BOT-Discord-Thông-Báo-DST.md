@@ -12,7 +12,6 @@ Link tải file [bot_discord_dst_v3.4.zip](https://github.com/hominhtri135/DoNot
 3. [Chỉnh sửa file `.\src\settings.js`](#3-chỉnh-sửa-file-srcsettingsjs-bằng-notepad)
 4. [Chạy BOT](#4-chạy-bot)
 5. [Cách sử dụng và Lưu Ý](#5-cách-sử-dụng-và-lưu-Ý)
-6. 📂[Cách tải file Github](#cách-tải-file-github)
 
 ## 1. Tạo BOT Discord
 - Truy cập [vào đây](https://discord.com/developers/applications) để tạo BOT
@@ -87,7 +86,3 @@ Link tải file [bot_discord_dst_v3.4.zip](https://github.com/hominhtri135/DoNot
 
 ![help_1](https://user-images.githubusercontent.com/57210639/179349124-e44cb664-834d-4f15-b5e2-3e4d63cb9c6e.png)
 ![help_2](https://user-images.githubusercontent.com/57210639/179349126-32f615c9-c02c-46d5-8b6d-d10dedfa129a.png)
-
-## 📂Cách tải file Github
-   Chuột phải vào Raw -> Lưu trang web thành -> Chọn nơi lưu -> Save 
-   ![image](https://user-images.githubusercontent.com/57210639/129554651-c22eb8d1-eee6-4746-9977-8c8b86f19077.png)
