@@ -18,8 +18,8 @@ Link tải file [bot_discord_dst_v3.4.zip](https://github.com/hominhtri135/DoNot
 - Truy cập [vào đây](https://discord.com/developers/applications) để tạo BOT
 - Chọn `New Application` -> Điền Tên BOT -> `Create`
 - Vào phần `Bot` -> `Add Bot` -> `Yes, do it!`
-- Lưu lại token của BOT![image](https://user-images.githubusercontent.com/57210639/128592478-a39cce56-44d9-436a-8f44-5c8077a40c06.png)
-- Vào phần `OAuth2` -> Trong phần `SCOPES` chọn `bot` -> phần `BOT PERMISSIONS` chọn `Manage Messages` -> `Copy`![image](https://user-images.githubusercontent.com/57210639/134899423-591a407f-0c66-4cad-aa09-682f6e49052f.png)
+- Lưu lại token của BOT, **Bật tính năng** `MESSAGE CONTENT INTENT`![image](https://user-images.githubusercontent.com/57210639/198075058-0c5a95e2-9f4b-48e1-9431-ef5d2170a900.png)
+- Vào phần `OAuth2` -> `URL Generator` -> Trong phần `SCOPES` chọn `bot` -> phần `BOT PERMISSIONS` chọn `Manage Messages` -> `Copy`![image](https://user-images.githubusercontent.com/57210639/198072667-86cd8c46-9edd-4e80-982a-a0e8d0fa5441.png)
 - Truy cập vào link vừa Copy để thêm BOT vào Discord![image](https://user-images.githubusercontent.com/57210639/128592696-1b5e814e-b0f9-41d5-82d2-5d4624fc63ed.png)
 
 
